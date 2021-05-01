@@ -1,0 +1,1 @@
+Welcome to the Windows-launcher-web wiki!
